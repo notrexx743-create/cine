@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "autocine",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "AutoCine",
   "description": "Automatic cinematic camera for live play and replays.",
   "environment": "client",

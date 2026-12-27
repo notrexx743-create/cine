@@ -18,6 +18,7 @@ public class AutoCine implements ClientModInitializer {
         KeyMapping toggle = key("toggle", GLFW.GLFW_KEY_F6);
         KeyMapping next = key("next", GLFW.GLFW_KEY_F7);
         KeyMapping target = key("target", GLFW.GLFW_KEY_F8);
+        KeyMapping hold = key("hold", GLFW.GLFW_KEY_F9);
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (client.level == null || client.player == null) {
@@ -27,6 +28,7 @@ public class AutoCine implements ClientModInitializer {
             while (toggle.consumeClick()) Director.toggle();
             while (next.consumeClick()) Director.nextShot();
             while (target.consumeClick()) Director.nextTarget();
+            while (hold.consumeClick()) Director.toggleHold();
         });
     }
 }
